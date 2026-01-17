@@ -1,0 +1,7 @@
+{
+  "name": "SparkyRecommends",
+  "description": "A delightful activity recommender that finds the perfect thing to do based on your location and company.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
